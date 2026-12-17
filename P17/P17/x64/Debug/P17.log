@@ -1,0 +1,3 @@
+﻿  P17.cpp
+C:\Users\kingm\Desktop\學校\HW_7\P17\P17.cpp(14,16): warning C4267: '=': 將 'size_t' 轉換為 'int'，資料可能遺失
+  P17.vcxproj -> C:\Users\kingm\Desktop\學校\HW_7\P17\x64\Debug\P17.exe
